@@ -1,0 +1,7 @@
+"customer_id","customer_name","email","phone","age","city"
+"1","Rahul Sharma","rahul@gmail.com","9876543210","25","Pune"
+"2","Anita Singh","anitagmail.com","98765","17","Mumbai"
+"3",NULL,"john@gmail.com","9999999999","30","Delhi"
+"4","Amit Patel","amit@gmail.com","8888888888","65","Ahmedabad"
+"5","Riya Das","riya@gmail.com","7777777777","28",NULL
+"6","Suman Roy","rahul@gmail.com","9876543210","35","Kolkata"
